@@ -15,7 +15,7 @@ Me gusta entender bien un problema antes de programarlo: pensar el diseño, eleg
 | Proyecto | Qué es | Mi parte | Tecnologías |
 |---|---|---|---|
 | **[UTN Tracker](https://github.com/juliapomboruiz/utn_tracker)**<br>[Ver la app](https://utntracker.vercel.app/login) | Seguimiento de la carrera y las correlatividades | Proyecto propio, de punta a punta | Java, Spring Boot, PostgreSQL, Next.js |
-| **[TiendaOnline](https://github.com/IAMAcosta/TP_FB)** | Backend de una tienda con microservicios | En equipo: consulta de clientes, Swagger y observabilidad | Java, Spring Boot, PostgreSQL, Grafana |
+| **[TiendaOnline](https://github.com/juliapomboruiz/TP_FB)** | Backend de una tienda con microservicios | En equipo: consulta de clientes, Swagger y observabilidad | Java, Spring Boot, PostgreSQL, Grafana |
 | **[Hotel Premier](https://github.com/GeronimoHassan/Proyecto-Titulo-Intermedio)** | Sistema de gestión hotelera | En equipo: portal del huésped con QR | Java, Spring Boot, MySQL, Next.js |
 | **[Licencias de conducir](https://github.com/gbelletti/metodos-agiles-26)** | Emisión y renovación de licencias | En equipo Scrum: cálculo de vigencia y emisión de copias | Java, Spring Boot, PostgreSQL, Next.js |
 
